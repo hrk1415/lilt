@@ -757,7 +757,14 @@ export default function App() {
       <footer className="footer">
         <span>Lilt — four synthesized voices, one reverb, one delay, zero samples.</span>
         <span className="footer-keys">
-          <kbd>Space</kbd> play / pause <span>·</span> your mix is saved in this browser
+          Developer: <strong>Hasinur</strong> · X:{" "}
+          <a href="https://x.com/hasinur1995" target="_blank" rel="noreferrer noopener">
+            @hasinur1995
+          </a>{" "}
+          · GitHub:{" "}
+          <a href="https://github.com/hrk1415" target="_blank" rel="noreferrer noopener">
+            github.com/hrk1415
+          </a>
         </span>
       </footer>
     </div>
